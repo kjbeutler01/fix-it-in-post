@@ -1,0 +1,7 @@
+{
+  "name": "Fix It In Post V1",
+  "description": "A high-contrast photography workflow assistant that analyzes your reference images and breaks down how to recreate them from shoot to social media.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
